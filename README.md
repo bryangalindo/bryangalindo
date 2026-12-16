@@ -12,7 +12,7 @@ Lead Data Engineer with 7 YOE.
 - Won "Best Use of Bolt" ($1,000) at AgentHacks 2025 for Pico.
 - Creator of [Concrete](https://getconcrete.io/?utm_source=github.com&utm_medium=referral&utm_campaign=profile), a blueprint for building your own Plaid connector for any AI agent.
 - Founding engineer at Rejections.fyi and Ori Technologies. Previously at Bank of America.
-- Ranked in the top 1% of Zach Wilson's data engineering bootcamp.
+- Ranked in the top 1% of [Zach Wilson](https://www.dataexpert.io/program/data-engineering-boot-camp-v2-combined-track)'s data engineering bootcamp (Winter 2025).
 
 
 [bryangalindo.com](https://bryangalindo.com) · [LinkedIn](https://linkedin.com/in/bryangalindo)
